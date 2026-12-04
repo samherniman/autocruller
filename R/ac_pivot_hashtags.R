@@ -6,7 +6,7 @@
 #' Volunteers are allowed to submit comments along with their CO2 timeseries
 #' measurements. These notes are saved in customNotes. Some volunteers use
 #' hashtags to submit variable value pairs in the format '#variable: value'.
-#' ac_pivot_hashtags() allows users to pull these from customNotes and create
+#' ac_pivot_hashtags_longer() allows users to pull these from customNotes and create
 #' columns for each. This will create a dataframe in long format
 #'
 #'
@@ -61,7 +61,7 @@ ac_pivot_hashtags_longer <- function(x) {
 #' Volunteers are allowed to submit comments along with their CO2 timeseries
 #' measurements. These notes are saved in customNotes. Some volunteers use
 #' hashtags to submit key value pairs in the format '#key: value'.
-#' ac_pivot_hashtags() allows users to pull these from customNotes and create
+#' ac_pivot_hashtags_wider() allows users to pull these from customNotes and create
 #' columns for each. This will create a dataframe in wide format
 #'
 #'
