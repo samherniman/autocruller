@@ -14,6 +14,10 @@
   : Make spatial transit data into an sf linestring
 - [`ac_make_transit_spatial()`](https://samherniman.github.io/autocruller/reference/ac_make_transit_spatial.md)
   : Turn transit measurements into an sf spatial dataframe
+- [`ac_pivot_hashtags_longer()`](https://samherniman.github.io/autocruller/reference/ac_pivot_hashtags_longer.md)
+  : Create columns for hashtags in customNotes in long format
+- [`ac_pivot_hashtags_wider()`](https://samherniman.github.io/autocruller/reference/ac_pivot_hashtags_wider.md)
+  : Create columns for hashtags in customNotes in wide format
 - [`ac_unnest_longer()`](https://samherniman.github.io/autocruller/reference/ac_unnest_longer.md)
   : Unnest a co2 df list-column into rows
 - [`co2_to_numeric()`](https://samherniman.github.io/autocruller/reference/co2_to_numeric.md)
